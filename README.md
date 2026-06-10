@@ -1,15 +1,15 @@
 # Contribution [#]: [Issue Title]
 
 **Contribution Number:** [1 / 2 / 3]  
-**Student:** [Your Name]  
-**Issue:** [GitHub issue link]  
+**Student:** Alexandr Trieu Linh B. Saidov 
+**Issue:** https://github.com/lance-format/lance/issues/2256
 **Status:** [Phase I / Phase II / Phase III / Phase IV] [In Progress / Complete]
 
 ---
 
 ## Why I Chose This Issue
 
-[1-2 paragraphs explaining why this issue interests you, how it matches your skills/learning goals, what you hope to learn]
+I honestly liked the whole project, even though I didn't understand all of it. This specific issue drew my attention because it includes vectors, which I'm kind of curious about. I also can use python or rust, and rust is something I would want to get more experience with. I hope to get more comfortable using AI on new unfamiliar codebases. 
 
 ---
 
